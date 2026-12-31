@@ -15,3 +15,7 @@ Tein tehtävät 1,2,3,4,7,10
 ## JS Moduuli 5 
 Tein tehtävät 1,2,5,6 
 - Pisteet 2 + 3 + 2 + 4 = 11
+
+# Flask
+Tein tehtävät 1,3
+- pisteet 4 + 6 = 10
